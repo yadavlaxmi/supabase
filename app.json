@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "tidbit",
+    "slug": "tidbit",
+    "scheme": "tidbit",
+    "plugins": ["expo-web-browser"]
+  }
+}
