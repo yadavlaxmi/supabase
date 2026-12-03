@@ -117,7 +117,10 @@ export default function App() {
     setLoading(true);
     setMessage('');
     try {
-      const redirectTo = Linking.createURL('auth/callback');
+      // const redirectTo = Linking.createURL('auth/callback');
+      // const redirectTo = Linking.createURL('auth/callback', { scheme: 'exp' });
+      const redirectTo ='exp://192.168.43.8:8081/--/auth/callback';
+      console.log('OAuth redirectTo:', redirectTo);
       const { data, error } = await supabase.auth.signInWithOAuth({
         provider: 'google',
         options: {
